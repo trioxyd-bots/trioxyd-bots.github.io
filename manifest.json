@@ -1,0 +1,2 @@
+{"id": "/", "name": "Trioxyd", "short_name": "Trioxyd", "description": "Three bots for Rocket League. A fan project, nothing for sale.", "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#0a1622", "theme_color": "#0a1622", "categories": ["games"],
+ "icons": [{"src": "/icone192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/icone512.png", "sizes": "512x512", "type": "image/png"}, {"src": "/icone512m.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}

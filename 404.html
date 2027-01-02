@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Trioxyd: page not found</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a1622">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/icone.svg" type="image/svg+xml">
+<link rel="preload" href="/polices/trioxyd-stade.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:S;src:url(/polices/trioxyd-stade.ttf);font-display:block}
+@font-face{font-family:T;src:url(/polices/trioxyd-texte.ttf);font-display:block}
+*{box-sizing:border-box;margin:0}
+body{min-height:100svh;display:grid;place-content:center;justify-items:center;gap:18px;padding:32px 20px;background:#0a1622;color:#fff;font:18px/1.5 'Segoe UI Variable Text','Segoe UI',system-ui,-apple-system,Roboto,sans-serif;text-align:center;overflow:hidden;position:relative}
+body::before,body::after{content:'';position:fixed;z-index:-1;width:46vw;height:34vh;bottom:0}
+body::before{left:0;background:#0d72dc;clip-path:polygon(0 0,38% 34%,100% 100%,0 100%)}
+body::after{right:0;background:#dd5a12;clip-path:polygon(100% 0,62% 34%,0 100%,100% 100%)}
+.score{display:grid;grid-template-columns:repeat(3,clamp(84px,24vw,132px));gap:6px;height:clamp(96px,27vw,150px);font:400 clamp(66px,19vw,108px)/1 S}
+.score b{font-weight:400;display:grid;place-items:center;padding-top:.06em;background:#0d72dc;clip-path:polygon(16px 0,100% 0,calc(100% - 14px) 100%,0 100%,0 16px)}
+.score b:nth-child(2){background:#f4f3ef;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);padding:0}
+.score b:nth-child(3){background:#c24a0c;clip-path:polygon(14px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%)}
+.score svg{width:66%;color:#07131d}
+h1{font:400 clamp(28px,7vw,44px)/1.1 S;margin-top:10px}
+a{margin-top:8px;background:#f4f3ef;color:#0a1622;text-decoration:none;font:22px/1 T;padding:17px 28px 15px;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+a:hover{background:#0d72dc;color:#fff}
+a:focus-visible{outline:3px solid #0a1622;outline-offset:-7px}
+</style>
+</head>
+<body>
+<div class="score" role="img" aria-label="404"><b>4</b><b><svg viewBox="-114 -114 228 228" aria-hidden="true"><path d="M0 -20L17.32 -10L17.32 10L0 20L-17.32 10L-17.32 -10Z" fill="currentColor"/><path d="M-25.08 -18.22L-52.71 -39.72L-39.45 -88.61L56 -96.99L-21.89 -60.14L0 -31Z" fill="#2f9cff"/><path d="M56 -96.99L15.75 -68.21L22.25 -43.66L25.08 -18.22L0 -31L-21.89 -60.14Z" fill="#07478f"/><path d="M28.32 -12.61L60.75 -25.79L96.47 10.14L56 96.99L63.03 11.11L26.85 15.5Z" fill="#1c9a48"/><path d="M56 96.99L51.19 47.74L26.69 41.09L3.24 30.83L26.85 15.5L63.03 11.11Z" fill="#04451c"/><path d="M-3.24 30.83L-8.04 65.51L-57.02 78.47L-112 0L-41.14 49.03L-26.85 15.5Z" fill="#cf1d22"/><path d="M-112 0L-66.94 20.47L-48.93 2.56L-28.32 -12.61L-26.85 15.5L-41.14 49.03Z" fill="#6d070b"/></svg></b><b>4</b></div>
+<h1>Page not found</h1>
+<p>There is nothing at this address.</p>
+<a href="/">Go to the site</a>
+<script>
+const T = {
+  fr: ['Page introuvable', 'Il n’y a rien à cette adresse.', 'Aller sur le site'],
+  es: ['Página no encontrada', 'No hay nada en esta dirección.', 'Ir al sitio'],
+  it: ['Pagina non trovata', 'A questo indirizzo non c’è nulla.', 'Vai al sito'],
+  de: ['Seite nicht gefunden', 'Unter dieser Adresse gibt es nichts.', 'Zur Website'],
+  pt: ['Página não encontrada', 'Não há nada neste endereço.', 'Ir para o site']
+};
+const S = {moves: 'gestes', results: 'resultats', training: 'entrainement', project: 'projet', gestes: 'gestes', resultats: 'resultats', entrainement: 'entrainement', projet: 'projet'};
+let l = new URLSearchParams(location.search).get('l') || T[location.pathname.split('/')[1]] && location.pathname.split('/')[1];
+try { l = l || localStorage.getItem('langue'); } catch {}
+const R = T[l] ? '/' + l + '/' : '/'; /* chaque langue a sa page (outils/pages.cjs) */
+if (T[l]) { document.documentElement.lang = l; document.title = (l === 'fr' ? 'Trioxyd : ' : 'Trioxyd: ') + T[l][0]; document.querySelector('a').href = R; ['h1', 'p', 'a'].forEach((s, i) => { document.querySelector(s).textContent = T[l][i]; }); }
+const m = location.pathname.toLowerCase().split('/').filter(Boolean).pop();
+if (Object.hasOwn(S, m)) location.replace(R + '#' + S[m]);
+else if (/^(corner-read|flip-reset-musty|air-dribble|double-tap|redirect|wall-dash|ceiling-shot|ceiling-pinch|ground-pinch|wall-read)$/.test(m)) location.replace(R + m + '/');
+</script>
+</body>
+</html>

@@ -1,0 +1,345 @@
+[
+{
+"nom": "corner",
+"n": 544,
+"but": 361,
+"im": 60,
+"voiture": 2,
+"reperes": [
+[
+121.2,
+"Flip reset"
+],
+[
+196.2,
+"Musty"
+],
+[
+300.0,
+"Corner read"
+]
+],
+"vitesse": 103,
+"haut": 12.9,
+"match": "26/12, 12 h 31",
+"a": 548.0,
+"duree": 6.02,
+"marque": 2,
+"vides": [
+[
+1,
+-4
+],
+[
+8,
+-116
+],
+[
+28,
+-22
+],
+[
+29,
+-347
+],
+[
+30,
+-306
+],
+[
+31,
+-336
+],
+[
+32,
+-55
+]
+]
+},
+{
+"nom": "double8",
+"n": 490,
+"but": 306,
+"im": 60,
+"voiture": 2,
+"reperes": [
+[
+234.0,
+"Double tap"
+]
+],
+"vitesse": 67,
+"haut": 7.7,
+"match": "26/12, 12 h 31",
+"a": 492.1,
+"duree": 5.1,
+"marque": 2,
+"vides": [
+[
+8,
+-55
+],
+[
+9,
+-28
+],
+[
+23,
+-55
+]
+]
+},
+{
+"nom": "dash",
+"n": 415,
+"but": 232,
+"im": 60,
+"voiture": 0,
+"reperes": [
+[
+78.0,
+"Wall dash"
+],
+[
+156.0,
+"Tir"
+]
+],
+"vitesse": 106,
+"haut": 10.4,
+"match": "26/12, 07 h 57",
+"a": 125.1,
+"duree": 3.86,
+"marque": 0,
+"vides": [
+[
+14,
+-1
+],
+[
+27,
+-39
+],
+[
+30,
+-466
+],
+[
+32,
+-424
+],
+[
+33,
+-165
+]
+],
+"colle": [
+40,
+128
+]
+},
+{
+"nom": "redirect",
+"n": 470,
+"but": 289,
+"im": 60,
+"voiture": 2,
+"reperes": [
+[
+73.8,
+"Passe"
+],
+[
+204.0,
+"Redirect"
+]
+],
+"vitesse": 96,
+"haut": 10.7,
+"match": "26/12, 12 h 46",
+"a": 200.4,
+"duree": 4.82,
+"marque": 2,
+"vides": [
+[
+0,
+-27
+],
+[
+10,
+-16
+],
+[
+13,
+-217
+],
+[
+25,
+-173
+],
+[
+30,
+-93
+],
+[
+32,
+-14
+]
+],
+"passeur": 0
+},
+{
+"nom": "musty",
+"n": 498,
+"but": 314,
+"im": 60,
+"voiture": 0,
+"reperes": [
+[
+173.5,
+"Flip reset"
+],
+[
+232.0,
+"Musty"
+]
+],
+"vitesse": 119,
+"haut": 10.8,
+"contre": "Chronos",
+"duree": 5.23,
+"marque": 0,
+"vides": [
+[
+2,
+-38
+],
+[
+4,
+-82
+],
+[
+21,
+-117
+]
+]
+},
+{
+"nom": "air",
+"n": 531,
+"but": 347,
+"im": 60,
+"voiture": 2,
+"reperes": [
+[
+98.8,
+"Air dribble"
+]
+],
+"vitesse": 74,
+"haut": 9.4,
+"contre": "Mechanoid",
+"duree": 5.78,
+"marque": 2,
+"vides": [
+[
+1,
+-119
+]
+]
+},
+{
+"nom": "sol",
+"n": 447,
+"but": 263,
+"im": 60,
+"voiture": 2,
+"reperes": [
+[
+241.5,
+"Ground pinch"
+]
+],
+"vitesse": 149,
+"haut": 8.5,
+"contre": "QuestionMark",
+"duree": 4.38,
+"marque": 2,
+"vides": [
+[
+0,
+-158
+],
+[
+1,
+-77
+],
+[
+6,
+-16
+]
+]
+},
+{
+"nom": "plafond",
+"n": 460,
+"but": 276,
+"im": 60,
+"voiture": 0,
+"reperes": [
+[
+79,
+"Plafond"
+],
+[
+166,
+"Ceiling shot"
+]
+],
+"vitesse": 89,
+"haut": 19.6,
+"prepare": 1,
+"duree": 4.6,
+"marque": 0
+},
+{
+"nom": "pinch",
+"n": 334,
+"but": 150,
+"im": 60,
+"voiture": 0,
+"reperes": [
+[
+49,
+"Ceiling pinch"
+]
+],
+"vitesse": 137,
+"haut": 19.5,
+"prepare": 1,
+"duree": 2.5,
+"marque": 0
+},
+{
+"nom": "mur",
+"n": 600,
+"but": 416,
+"im": 60,
+"voiture": 0,
+"reperes": [
+[
+152,
+"Flip reset"
+],
+[
+323,
+"Wall read"
+]
+],
+"vitesse": 99,
+"haut": 13.1,
+"prepare": 1,
+"duree": 6.93,
+"marque": 0
+}
+]
